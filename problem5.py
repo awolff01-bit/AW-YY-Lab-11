@@ -8,7 +8,9 @@ def key_value_swap(dictionary):
   {1: 'a', 'b': 3, 4: 'c'}
   >>> key_value_swap({'a': 1, 'b': 1, 'c': 4})
   {1: ['a','b'], 4: 'c'}
-  >>> key_value_swap({'a' : 2, 'b' : 5, 'c' : 8})
+  >>> key_value_swap({'a': 8, 'b': 8, 'c': 9})
+  {8: ['a', 'b'], 9: 'c'}
+  >>> key_value_swap({'a': 2, 'b' : 5, 'c' : 8})
   {2: 'a', 5: 'b', 8: 'c'}
   """
   swap={}
