@@ -1,6 +1,7 @@
+from prolem1 import string_to_char_dict
 def is_permutation(string1, string2):
   """
-  ## add to this and doctests
+  evaluates if two strings are permutations of eachother 
 
   >>> is_permutation("aaaa", "aaaa")
   True
@@ -8,5 +9,10 @@ def is_permutation(string1, string2):
   True
   >>> is_permutation("abc", "cbd")
   False
+  >>> is_permutation("adc", "dca")
+  True
+  >>> is permutation("abd", "acb"
+  False
   """
-  ## here as well
+return string_to_char_dict(string1)==string_to_char_dict(string2)
+
